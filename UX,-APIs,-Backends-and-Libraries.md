@@ -38,6 +38,12 @@ In this section we explore different alternatives to build some of the core feat
 * [Leaflet](http://leafletjs.com/)
 * [MapQuest Developer Network](https://developer.mapquest.com/)
 * [@ngrx/store](https://github.com/ngrx/store)
+* [Immutable.js](https://facebook.github.io/immutable-js/)
+* [idb](https://www.npmjs.com/package/idb)
+* [idb-keyval](https://www.npmjs.com/package/idb-keyval)
+* [localForage](http://localforage.github.io/localForage/)
+* [PouchDB](https://pouchdb.com/)
+* [RethinkDB](https://www.rethinkdb.com/)
 
 ## Starters
 
