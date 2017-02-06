@@ -3,6 +3,7 @@ Here you are a collection of resources to better understand different aspects of
 ## Pitfalls
 
 * <http://angularjs.blogspot.com.es/2016/04/5-rookie-mistakes-to-avoid-with-angular.html>
+* <https://vsavkin.com/functional-typescript-316f0e003dc6#.brl2kmpsb>
 
 ## Components
 
@@ -24,6 +25,7 @@ Here you are a collection of resources to better understand different aspects of
 * <https://netbasal.com/angular-stop-using-observable-when-you-should-use-a-promise-8da0788a8d2#.ha2jrbw76>
 * <https://blog.thoughtram.io/angular/2016/06/16/cold-vs-hot-observables.html>
 * <http://blog.angular-university.io/functional-reactive-programming-for-angular-2-developers-rxjs-and-observables/>
+* <https://egghead.io/courses/build-an-angular-2-instant-search-component>
 
 ## Immutability & Change Detection Strategy
 
