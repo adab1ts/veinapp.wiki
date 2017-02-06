@@ -50,14 +50,14 @@ In this section we explore different alternatives to build some of the core feat
 ## Starters
 
 * [Quickstart app for Teradata Covalent UI Platform](https://github.com/Teradata/covalent-quickstart)
-* [Angular2 Leaflet Starter](https://github.com/haoliangyu/angular2-leaflet-starter)
+* [Angular 2 Leaflet Starter](https://github.com/haoliangyu/angular2-leaflet-starter)
 * [Angular 2 Redux Example](https://github.com/rangle/angular2-redux-example)
 
 ## Tips and Hints
 
-* [Angularfire 2 + Geofire 4](https://github.com/angular/angularfire2/issues/280)
+* [AngularFire 2 + GeoFire 4](https://github.com/angular/angularfire2/issues/280)
 * [TSC: Cannot find module 'geofire'](https://github.com/firebase/geofire-js/issues/116)
-* [Using GeoFire in an Angular2 App](http://stackoverflow.com/questions/39054386/using-geofire-in-an-angular2-app)
+* [Using GeoFire in an Angular 2 App](http://stackoverflow.com/questions/39054386/using-geofire-in-an-angular2-app)
 
 ## Resources
 
