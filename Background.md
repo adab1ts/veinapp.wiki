@@ -70,6 +70,11 @@ Here you are a collection of resources to better understand different aspects of
 * <https://toddmotto.com/angular-dependency-injection>
 * <https://blog.thoughtram.io/angular/2015/09/17/resolve-service-dependencies-in-angular-2.html>
 
+### Zones
+
+* <https://blog.thoughtram.io/angular/2016/01/22/understanding-zones.html>
+* <https://blog.thoughtram.io/angular/2016/02/01/zones-in-angular-2.html>
+
 ### Testing
 
 * <https://vsavkin.com/three-ways-to-test-angular-2-components-dcea8e90bd8d#.6cn80ifsa>
