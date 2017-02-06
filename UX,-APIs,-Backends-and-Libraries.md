@@ -44,6 +44,8 @@ In this section we explore different alternatives to build some of the core feat
 * [localForage](http://localforage.github.io/localForage/)
 * [PouchDB](https://pouchdb.com/)
 * [RethinkDB](https://www.rethinkdb.com/)
+* [Jest](http://facebook.github.io/jest/)
+* [Ava](https://github.com/avajs/ava)
 
 ## Starters
 
