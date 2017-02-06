@@ -14,7 +14,7 @@ In this section we explore different alternatives to build some of the core feat
 ### Geocoding
 
 * [Mapzen Search](https://mapzen.com/products/search/?lng=-73.98050&lat=40.72590&zoom=12)
-* [LocationIQ](http://locationiq.org/)
+* [LocationIQ](https://locationiq.org/)
 * [MapQuest](https://developer.mapquest.com/)
 * [OpenCage Geocoder](https://geocoder.opencagedata.com/)
 
