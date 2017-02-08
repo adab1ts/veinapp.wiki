@@ -59,7 +59,7 @@ In this section we explore different alternatives to build some of the core feat
 * [Jest](http://facebook.github.io/jest/)
 * [Ava](https://github.com/avajs/ava)
 
-#### UX
+#### UI
 
 * [Teradata Covalent UI Platform](https://teradata.github.io/covalent/#/)
 * [Angular Material](https://material.angular.io/)
