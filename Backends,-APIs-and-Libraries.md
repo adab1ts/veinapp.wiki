@@ -1,5 +1,12 @@
 In this section we explore different alternatives to build some of the core features of the app. They are exposed in order of preference.
 
+* [Backends](#backends)
+* [APIs](#apis)
+* [Libraries](#libraries)
+* [Tips and Hints](#tips-and-hints)
+* [Starters](#starters)
+* [Resources](#resources)
+
 ## Backends
 
 * [Firebase](https://firebase.google.com/docs/database/)
