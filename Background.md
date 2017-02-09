@@ -90,6 +90,7 @@ Here you are a collection of resources to better understand different aspects of
 
 ## Testing
 
+* <https://angular.io/docs/ts/latest/guide/testing.html>
 * <https://vsavkin.com/three-ways-to-test-angular-2-components-dcea8e90bd8d#.6cn80ifsa>
 * <https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.e1m7bt4b1>
 * <https://developers.livechatinc.com/blog/testing-angular-2-apps-part-1-beginning/>
