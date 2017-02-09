@@ -1,5 +1,18 @@
 Here you are a collection of resources to better understand different aspects of the app's architecture, as well as several options to take into account when developing its fundamental building blocks.
 
+* [Pitfalls](#pitfalls)
+* [Components](#components)
+* [Forms](#forms)
+* [RxJS and Observables](#rxjs-and-observables)
+* [Immutability and Change Detection Strategy](#immutability-and-change-detection-strategy)
+* [Redux](#redux)
+* [Routing](#routing)
+* [Lazy Loading](#lazy-loading)
+* [Dependency Injection](#dependency-injection)
+* [Zones](#zones)
+* [Testing](#testing)
+* [Compiling](#compiling)
+
 ## Pitfalls
 
 * <http://angularjs.blogspot.com.es/2016/04/5-rookie-mistakes-to-avoid-with-angular.html>
@@ -27,7 +40,7 @@ Here you are a collection of resources to better understand different aspects of
 * <http://blog.angular-university.io/functional-reactive-programming-for-angular-2-developers-rxjs-and-observables/>
 * <https://egghead.io/courses/build-an-angular-2-instant-search-component>
 
-## Immutability & Change Detection Strategy
+## Immutability and Change Detection Strategy
 
 * <https://vsavkin.com/immutability-vs-encapsulation-90549ab74487#.jvl1vq4gk>
 * <https://vsavkin.com/change-detection-in-angular-2-4f216b855d4c#.5ugto4gg9>
