@@ -48,8 +48,9 @@ Here you are a collection of resources to better understand different aspects of
 * <http://blog.angular-university.io/how-does-angular-2-change-detection-really-work/>
 * <http://blog.scottlogic.com/2016/01/05/angular2-with-immutablejs.html>
 
-## Redux
+## State Management
 
+* <https://blog.nrwl.io/managing-state-in-angular-applications-22b75ef5625f#.t3nktt8u5>
 * <http://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/>
 * <http://onehungrymind.com/build-better-angular-2-application-redux-ngrx/>
 * <https://houssein.me/redux/immutablejs/angular/2016/07/04/angular2-with-immutablejs-and-redux.html>
