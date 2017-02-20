@@ -5,7 +5,7 @@ Here you are a collection of resources to better understand different aspects of
 * [Forms](#forms)
 * [RxJS and Observables](#rxjs-and-observables)
 * [Immutability and Change Detection Strategy](#immutability-and-change-detection-strategy)
-* [Redux](#redux)
+* [State Management](#state-management)
 * [Routing](#routing)
 * [Lazy Loading](#lazy-loading)
 * [Dependency Injection](#dependency-injection)
