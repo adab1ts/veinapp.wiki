@@ -12,6 +12,7 @@ Here you are a collection of resources to better understand different aspects of
 * [Zones](#zones)
 * [Testing](#testing)
 * [Compiling](#compiling)
+* [Angular Material / Teradata] (#angular-material-teradata)
 
 ## Pitfalls
 
@@ -105,3 +106,7 @@ Here you are a collection of resources to better understand different aspects of
 * <http://blog.angular-university.io/angular2-ngmodule/>
 * <https://blog.nrwl.io/angular-is-aot-worth-it-8fa02eaf64d4#.bwhv1cyzn>
 * <http://blog.mgechev.com/2016/08/14/ahead-of-time-compilation-angular-offline-precompilation/>
+
+## Angular Material / Covalent
+
+* <https://medium.com/@ladyleet/setting-up-your-first-angular-2-project-using-angular-material2-5db18a174165#.xwzkofwa2>
