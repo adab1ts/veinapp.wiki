@@ -93,7 +93,7 @@ In this section we explore different alternatives to build some of the core feat
 * [Continuous Integration | Angular CLI + Firebase + Travis CI](https://houssein.me/continuous-integration-angular-firebase-travisci)
 * [Progressive Web Apps with Angular 2+](https://houssein.me/progressive-angular-applications)
 
-### Angular Material and Covalent
+#### Angular Material and Covalent
 
 * [Setting up your first Angular (2) Project Using Angular Material (2)](https://medium.com/@ladyleet/setting-up-your-first-angular-2-project-using-angular-material2-5db18a174165#.xwzkofwa2)
 * [Adding Material2 to Angular app](https://www.youtube.com/watch?v=_TfahtINWUE&t=1901s)
