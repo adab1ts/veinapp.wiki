@@ -95,9 +95,9 @@ In this section we explore different alternatives to build some of the core feat
 
 ### Angular Material and Covalent
 
-* <https://medium.com/@ladyleet/setting-up-your-first-angular-2-project-using-angular-material2-5db18a174165#.xwzkofwa2>
-* <https://www.youtube.com/watch?v=_TfahtINWUE&t=1901s>
-* <https://www.youtube.com/watch?v=rRiV_b3WsoY>
-* <https://medium.com/covalent-ui/covalent-1-0-0-beta-1-released-e3c2d07fdfc2#.gik47kdpx>
-* <http://www.gistia.com/getting-started-covalent-angular-2/>
-* <https://coursetro.com/posts/code/29/Working-with-Angular-2-Material>
+* [Setting up your first Angular (2) Project Using Angular Material (2)](https://medium.com/@ladyleet/setting-up-your-first-angular-2-project-using-angular-material2-5db18a174165#.xwzkofwa2)
+* [Adding Material2 to Angular app](https://www.youtube.com/watch?v=_TfahtINWUE&t=1901s)
+* [Angular Material: Titanium Octopus - Kara Erickson, Jeremy Elbourn](https://www.youtube.com/watch?v=rRiV_b3WsoY)
+* [Covalent 1.0.0 beta.1 released](https://medium.com/covalent-ui/covalent-1-0-0-beta-1-released-e3c2d07fdfc2#.gik47kdpx)
+* [Getting Started with Covalent and Angular 2](http://www.gistia.com/getting-started-covalent-angular-2/)
+* [Working with Angular 2 Material](https://coursetro.com/posts/code/29/Working-with-Angular-2-Material)
