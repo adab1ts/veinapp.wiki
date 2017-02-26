@@ -101,3 +101,4 @@ In this section we explore different alternatives to build some of the core feat
 * [Covalent 1.0.0 beta.1 released](https://medium.com/covalent-ui/covalent-1-0-0-beta-1-released-e3c2d07fdfc2#.gik47kdpx)
 * [Getting Started with Covalent and Angular 2](http://www.gistia.com/getting-started-covalent-angular-2/)
 * [Working with Angular 2 Material](https://coursetro.com/posts/code/29/Working-with-Angular-2-Material)
+* [responsive layouts on top of CSS3 flexbox](https://material.angularjs.org/latest/layout/introduction) -> Flex positioning from Material 1, valid for Material 2
