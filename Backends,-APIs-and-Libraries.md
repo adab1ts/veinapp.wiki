@@ -102,3 +102,5 @@ In this section we explore different alternatives to build some of the core feat
 * [Getting Started with Covalent and Angular 2](http://www.gistia.com/getting-started-covalent-angular-2/)
 * [Working with Angular 2 Material](https://coursetro.com/posts/code/29/Working-with-Angular-2-Material)
 * [responsive layouts on top of CSS3 flexbox](https://material.angularjs.org/latest/layout/introduction) -> Flex positioning from Material 1, valid for Material 2
+* [Building Beautiful Web Apps With Angular Material - Part I](https://www.barbarianmeetscoding.com/blog/2017/01/31/building-beautiful-web-apps-with-angular-material-part-i/)
+* [Building Beautiful Web Apps With Angular Material - Part II](https://www.barbarianmeetscoding.com/blog/2017/02/08/building-beautiful-web-apps-with-angular-material-part-ii/)
