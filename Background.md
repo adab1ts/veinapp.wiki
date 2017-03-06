@@ -53,6 +53,7 @@ Here you are a collection of resources to better understand different aspects of
 * <https://blog.nrwl.io/managing-state-in-angular-applications-22b75ef5625f#.t3nktt8u5>
 * <http://blog.ng-book.com/introduction-to-redux-with-typescript-and-angular-2/>
 * <http://onehungrymind.com/build-better-angular-2-application-redux-ngrx/>
+* <https://gist.github.com/btroncone/a6e4347326749f938510>
 * <https://houssein.me/redux/immutablejs/angular/2016/07/04/angular2-with-immutablejs-and-redux.html>
 * <http://blog.angular-university.io/angular-2-application-architecture-building-flux-like-apps-using-redux-and-immutable-js-js/>
 * <http://blog.angular-university.io/angular-2-redux-ngrx-rxjs/>
